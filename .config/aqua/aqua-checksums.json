@@ -11,6 +11,11 @@
       "algorithm": "sha256"
     },
     {
+      "id": "github_release/github.com/BurntSushi/ripgrep/16.0.0/ripgrep-16.0.0-aarch64-apple-darwin.tar.gz",
+      "checksum": "5A145656D5067144001BFCE6648767FD3254599AA736F1FFDB7FB907760B8CA1",
+      "algorithm": "sha256"
+    },
+    {
       "id": "github_release/github.com/ClementTsang/bottom/0.14.9/bottom_aarch64-apple-darwin.tar.gz",
       "checksum": "28358E19A3D62B3778FC0D1778B0028A682059145C9AC38AC5076BF124D77714",
       "algorithm": "sha256"
@@ -36,6 +41,26 @@
       "algorithm": "sha256"
     },
     {
+      "id": "github_release/github.com/astral-sh/uv/0.13.10/uv-aarch64-apple-darwin.tar.gz",
+      "checksum": "E419BF07533BDBF48795FC793601C834DD79DB57A8C49CE8E25CFE3A8639958D",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/astral-sh/uv/0.13.7/uv-aarch64-apple-darwin.tar.gz",
+      "checksum": "81B811B57E4624DF7ED3AAC148E0359100D9962F3D9DCE00AEC533DC2E086731",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/astral-sh/uv/0.13.8/uv-aarch64-apple-darwin.tar.gz",
+      "checksum": "6B71028A6B904F2AE3340EF52E595512DE807D06C0A20EAEF2F692581B246558",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/astral-sh/uv/0.13.9/uv-aarch64-apple-darwin.tar.gz",
+      "checksum": "5AECA67F2283F75235DE40D0BD9C0A5BBC5FCE23B6D48B3BF9FA1B2DB08382CA",
+      "algorithm": "sha256"
+    },
+    {
       "id": "github_release/github.com/bitwarden/clients/cli-v2026.10.0/bw-macos-arm64-2026.10.0.zip",
       "checksum": "062C880508678B8D936AB2522A3A1E92D60F52B5C534E71406E9B47329E95207",
       "algorithm": "sha256"
@@ -58,6 +83,16 @@
     {
       "id": "github_release/github.com/cli/cli/v2.103.3/gh_2.103.3_macOS_arm64.zip",
       "checksum": "D700207EAE9AE98FE2B89535C2C087C07823D4628C56364695A5A07EF311C062",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/cli/cli/v2.104.0/gh_2.104.0_macOS_arm64.zip",
+      "checksum": "23B12706219B9892E44236F988444A24ADCF29284E16B35E03BA5B863FB6EB8E",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/cli/cli/v2.105.0/gh_2.105.0_macOS_arm64.zip",
+      "checksum": "2A5D03103AE444927383B93D9FFD65579A26E2EB900CE1CF11F55258D5319DED",
       "algorithm": "sha256"
     },
     {
@@ -126,8 +161,48 @@
       "algorithm": "sha512"
     },
     {
+      "id": "github_release/github.com/jdx/mise/v2026.11.10/mise-v2026.11.10-macos-arm64.tar.gz",
+      "checksum": "213B19916916D6B233D6D09B3DA9F616916EBA74276991F67A860EACC266C391D2D248E35EC9E7D90DA7F20543F13101596B5C5C01D9620F8E2C100A30899E80",
+      "algorithm": "sha512"
+    },
+    {
+      "id": "github_release/github.com/jdx/mise/v2026.11.12/mise-v2026.11.12-macos-arm64.tar.gz",
+      "checksum": "310AD4E03C69581A57C8B9973A592F16ED6E0A9D3F2D30F942B214CCE7777E348954C865518F0E915407CAC8A86A46B93FF765B6BCC7809FBEB4428C12B71604",
+      "algorithm": "sha512"
+    },
+    {
+      "id": "github_release/github.com/jdx/mise/v2026.11.14/mise-v2026.11.14-macos-arm64.tar.gz",
+      "checksum": "9ED1E95EB744C385E1A57B94831CE551D5CFB515670201909DDCBD5DF921034457C7433A14CBC3602E4C26804354AAF64E7A99738EC764BA3A4237A6CCBBC6F5",
+      "algorithm": "sha512"
+    },
+    {
+      "id": "github_release/github.com/jdx/mise/v2026.11.2/mise-v2026.11.2-macos-arm64.tar.gz",
+      "checksum": "8C584F1B45846B0DA6D94EB9524045A3B4966A2B783D5BD662AB21D9AD988B768814ECA42C89FEB06F530D83B05CCF44CC723EA2500A81E879C952AD6892135E",
+      "algorithm": "sha512"
+    },
+    {
+      "id": "github_release/github.com/jdx/mise/v2026.11.4/mise-v2026.11.4-macos-arm64.tar.gz",
+      "checksum": "5EE5B26963D0B707FEDA6482D7AFF662FC4EB1A2382BD5B70676731186DB4CDB3663422C6F2E0FA5B8A5CF2E3F4AFEA5D60E7A6F1D97A6C208D37472D91A402E",
+      "algorithm": "sha512"
+    },
+    {
+      "id": "github_release/github.com/jdx/mise/v2026.11.5/mise-v2026.11.5-macos-arm64.tar.gz",
+      "checksum": "E0CC55461CF70004A27A69DF7645EF27A29C6F57F617CDE9EA03C2C8B3DD4FD3075700A0CFD61EFCCAD8AB199B172D4897333DCF3707D6C351760C49AB42962D",
+      "algorithm": "sha512"
+    },
+    {
+      "id": "github_release/github.com/jdx/mise/v2026.11.9/mise-v2026.11.9-macos-arm64.tar.gz",
+      "checksum": "BB7ED7B1590A214C1234AE158974B16E210F403D8AF162BFE7CA455EDC7C9D27E5948CF0967D6DDCEFD20CCA4713B546AA919A03EF9CFEE882E55425438E3A94",
+      "algorithm": "sha512"
+    },
+    {
       "id": "github_release/github.com/jesseduffield/lazygit/v0.66.2/lazygit_0.66.2_darwin_arm64.tar.gz",
       "checksum": "FADDA59AE7665BA556FCBAA704C7EADE6E40D016D3F3B25D6327DD1F3F906A0C",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/jesseduffield/lazygit/v0.66.3/lazygit_0.66.3_darwin_arm64.tar.gz",
+      "checksum": "6873E6B7A538B521C4D7FF3F76EC49E6DCAFA41E6053A6AAE33C12F62663E163",
       "algorithm": "sha256"
     },
     {
@@ -141,8 +216,18 @@
       "algorithm": "sha256"
     },
     {
+      "id": "github_release/github.com/junegunn/fzf/v0.75.0/fzf-0.75.0-darwin_arm64.tar.gz",
+      "checksum": "1E76698EB481436E42119BEA6AA6E2BD9552FF090789D769C286E3C3A4E0DED6",
+      "algorithm": "sha256"
+    },
+    {
       "id": "github_release/github.com/kayac/ecspresso/v2.8.7/ecspresso_2.8.7_darwin_arm64.tar.gz",
       "checksum": "8C26A9D293CB0C29242E0CE9FBED0504368085F9D1FD33233A8BA568A210EFB2",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/kayac/ecspresso/v3.0.0/ecspresso_3.0.0_darwin_arm64.tar.gz",
+      "checksum": "7D47A96CEA99C64D6913417BF886CCB704E0D248B0A35EF4CCB1D1930988CFD0",
       "algorithm": "sha256"
     },
     {
@@ -158,6 +243,11 @@
     {
       "id": "github_release/github.com/openai/codex/rust-v0.163.0/codex-package-aarch64-apple-darwin.tar.gz",
       "checksum": "B0344FC2E41F15E0071147E5869008047B8FF4BF2C4A8897975D3BAE3F103B34",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/openai/codex/rust-v0.166.0/codex-package-aarch64-apple-darwin.tar.gz",
+      "checksum": "55A440CB579F970ABE7C79AB181E54B0EA4C419BE99F333BBD868EEBAC9C21F0",
       "algorithm": "sha256"
     },
     {
@@ -196,6 +286,11 @@
       "algorithm": "sha256"
     },
     {
+      "id": "github_release/github.com/tree-sitter/tree-sitter/v0.27.2/tree-sitter-macos-arm64.gz",
+      "checksum": "5A08B66E5713B0C69691611250B2191D07139647A3C6E39BA85954284B634D2D",
+      "algorithm": "sha256"
+    },
+    {
       "id": "github_release/github.com/tstack/lnav/v0.14.1/lnav-0.14.1-aarch64-macos.zip",
       "checksum": "3B860EC5B2368E045A500C107006EEE7077F9B66692DC17FCBF0B36A859F6631",
       "algorithm": "sha256"
@@ -203,6 +298,11 @@
     {
       "id": "github_release/github.com/x-motemen/ghq/v1.11.2/ghq_darwin_arm64.zip",
       "checksum": "9249F7288562E94F7E023B52523FBB21AED5D4A2",
+      "algorithm": "sha1"
+    },
+    {
+      "id": "github_release/github.com/x-motemen/ghq/v1.12.0/ghq_darwin_arm64.zip",
+      "checksum": "FA97C8C370E61DD4E0D0874B8603C7E6BB2B25BE",
       "algorithm": "sha1"
     },
     {
@@ -258,6 +358,36 @@
     {
       "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.581.1/registry.yaml",
       "checksum": "4E93900B95DFA557FB596905B205090F22224A2DDF71DF984FCAF4D2ECA775ECDA75A3E0CA3B7E100475B698907746A3FBF79565ED171AD4222A4C7752C23750",
+      "algorithm": "sha512"
+    },
+    {
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.583.0/registry.yaml",
+      "checksum": "E2150058215825F29C823432094EDFE94B7B676BE6182BA054E912554CADC61560CD2E80C974E1EB7F6A9E9EB69A05144966AA906801B83DD219000736B59DC9",
+      "algorithm": "sha512"
+    },
+    {
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.587.0/registry.yaml",
+      "checksum": "B03E30DD6A3891859911E30038CBF1C7DC3AA91B6C7FED8204969FEF0D1A9E3D8782366F5A1F62714C8A254D1F0EC9AFBAED5544A51D21FF74DCF9F436D2998C",
+      "algorithm": "sha512"
+    },
+    {
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.589.0/registry.yaml",
+      "checksum": "1E52E7D5E13E60194FF68828695B5B999DC6A932DC4AC591BBD6C0D5A8575B0266DF3112DA16054AB79D05E4E7B8189BE9A0E25756D7920A97647EA601F3C6D4",
+      "algorithm": "sha512"
+    },
+    {
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.591.0/registry.yaml",
+      "checksum": "EE4B8A1E29B80C4511444DBCEB4AADB18D38FEFB3493720989F4436F1E0DFF20E4F23CBAEE55040AF417E169290A1622D43BC3F21567F9BF29BF9FCFC45E3385",
+      "algorithm": "sha512"
+    },
+    {
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.593.0/registry.yaml",
+      "checksum": "15E71523CE6524EE0A2265A7CFEB0E1BE03724F3BCB06F2E2F5A3835EE2A086E3F38229BDA43FBB59D5E1A0780740BFAD970C3D6D853D39FDD3DE9F79AF2B6BA",
+      "algorithm": "sha512"
+    },
+    {
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.594.0/registry.yaml",
+      "checksum": "4F4766F30B686E72654A423C7835384A75A0BF16A750718EEEAC364BE0095AA67603773891875ECD691ED190602420040D3259EFE80563FF883C5EA9251C1555",
       "algorithm": "sha512"
     }
   ]
