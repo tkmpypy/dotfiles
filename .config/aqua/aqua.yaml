@@ -17,7 +17,7 @@ packages:
   - name: sharkdp/fd@v10.5.2
   - name: dandavison/delta@0.22.0
   - name: sharkdp/bat@v0.26.1
-  - name: charmbracelet/glow@v3.0.0
+  - name: charmbracelet/glow@v3.1.0
   - name: jesseduffield/lazygit@v0.66.3
   - name: denisidoro/navi@v2.24.0
   - name: ClementTsang/bottom@0.15.0
