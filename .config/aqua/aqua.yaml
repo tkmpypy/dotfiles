@@ -42,7 +42,7 @@ packages:
   - name: nektos/act@v0.2.99
   - name: kayac/ecspresso@v3.0.1
   - name: FiloSottile/mkcert@v1.4.4
-  - name: tree-sitter/tree-sitter@v0.27.2
+  - name: tree-sitter/tree-sitter@v0.27.3
   - name: snyk/cli@v1.1309.1
   - name: tstack/lnav@v0.14.1
   - name: anthropics/claude-code@v2.1.20
