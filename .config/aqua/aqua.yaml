@@ -49,3 +49,4 @@ packages:
   - name: evilmartians/lefthook@v2.2.4
   - name: openai/codex@rust-v0.171.0
   - name: herdrdev/herdr@v0.9.5
+  - name: modem-dev/hunk@v0.26.0

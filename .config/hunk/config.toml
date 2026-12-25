@@ -1,0 +1,2 @@
+watch = true # ファイル変更で画面を自動リロード
+agent_notes = true # agentのコメントをデフォルトで表示

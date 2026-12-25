@@ -236,6 +236,11 @@
       "algorithm": "sha256"
     },
     {
+      "id": "github_release/github.com/modem-dev/hunk/v0.26.0/hunkdiff-darwin-arm64.tar.gz",
+      "checksum": "A54444E4DAFADBE63EF2221A4D91ACADD9FF9FF67171BEC88A6BD2F67B8D5543",
+      "algorithm": "sha256"
+    },
+    {
       "id": "github_release/github.com/nektos/act/v0.2.89/act_Darwin_arm64.tar.gz",
       "checksum": "48AE218AF96725F7635A66DE2B87E1E346893B02ADD0F16B92F560296B2151FC",
       "algorithm": "sha256"
