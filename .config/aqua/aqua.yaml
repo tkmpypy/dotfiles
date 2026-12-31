@@ -30,7 +30,7 @@ packages:
   - name: rhysd/vim-startuptime@v1.3.2
   - name: gitleaks/gitleaks@v8.30.1
   - name: evilmartians/lefthook@v2.3.3
-  - name: kubernetes/kubectl@v1.37.4
+  - name: kubernetes/kubectl@v1.38.0
   - name: goreleaser/goreleaser@v2.20.7
   - name: kubernetes-sigs/kustomize@kustomize/v5.8.3
   - name: yannh/kubeconform@v0.8.0
