@@ -47,6 +47,6 @@ packages:
   - name: tstack/lnav@v0.14.1
   - name: anthropics/claude-code@v2.1.20
   - name: evilmartians/lefthook@v2.3.3
-  - name: openai/codex@rust-v0.171.0
+  - name: openai/codex@rust-v0.180.0
   - name: herdrdev/herdr@v0.9.5
   - name: modem-dev/hunk@v0.26.0
