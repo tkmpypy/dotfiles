@@ -16,7 +16,7 @@ packages:
   - name: BurntSushi/ripgrep@16.0.0
   - name: sharkdp/fd@v10.5.2
   - name: dandavison/delta@0.25.0
-  - name: sharkdp/bat@v0.26.1
+  - name: sharkdp/bat@v0.27.0
   - name: charmbracelet/glow@v3.1.0
   - name: jesseduffield/lazygit@v0.68.0
   - name: denisidoro/navi@v2.24.0
