@@ -20,7 +20,7 @@ packages:
   - name: charmbracelet/glow@v3.1.0
   - name: jesseduffield/lazygit@v0.68.0
   - name: denisidoro/navi@v2.24.0
-  - name: ClementTsang/bottom@0.15.0
+  - name: ClementTsang/bottom@0.16.0
   - name: derailed/k9s@v0.60.0
   - name: x-motemen/ghq@v1.12.0
   - name: orhun/git-cliff@v2.14.2
